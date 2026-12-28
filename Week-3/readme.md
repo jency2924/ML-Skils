@@ -60,19 +60,19 @@ Week-3-Customer-Segmentation/
 
 Outputs
 
- ###Annual Income 
+ ### Annual Income 
 <img width="1188" height="731" alt="image" src="https://github.com/user-attachments/assets/4f314f6d-37ee-4906-ab75-7041223752ba" />
 
-###Spending Score
+### Spending Score
 <img width="1172" height="715" alt="image" src="https://github.com/user-attachments/assets/70142295-6776-41a5-9aa7-b4056aa457fd" />
 
-###boxplot
+### Boxplot
 <img width="893" height="472" alt="image" src="https://github.com/user-attachments/assets/3c93071f-bdb1-4b8d-8a90-45a21cbc1677" />
 
-###Elbow Method
+### Elbow Method
 <img width="900" height="608" alt="image" src="https://github.com/user-attachments/assets/2a8e6a4e-6d4c-4f03-a559-e105ff20e4bb" />
 
-###K-Means Clustering algorithm
+### K-Means Clustering algorithm
 <img width="900" height="530" alt="image" src="https://github.com/user-attachments/assets/19f4fb5b-99c5-455a-8fac-94130d134d23" />
 
 
